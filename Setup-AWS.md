@@ -39,6 +39,9 @@ pip install pymongo selenium webdriver-manager django
   ```
   (venv) ubuntu@ip-172-31-46-157:~/jc-all/theProject$ pip install -r ../gh/jcbackend/app/requirements.txt 
   ```
-  Solution is to 
+  Solution is to just do:
+  ```
+  pip install pymongo selenium webdriver-manager django
+  ```
 - Some packages got error installing.
 - Tried random packages, most succeeded.
