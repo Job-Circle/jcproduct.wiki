@@ -45,3 +45,4 @@ pip install pymongo selenium webdriver-manager django
   ```
 - Some packages got error installing.
 - Tried random packages, most succeeded.
+- `venv` is a must on AWS instance to run Django.
