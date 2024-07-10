@@ -19,7 +19,6 @@ sudo apt install -y libssl-dev
 sudo apt install -y zlib1g-dev
 sudo apt install -y libbz2-dev
 sudo apt install -y libreadline-dev
-sudo apt install -y libsqlite3-dev
 sudo apt install -y wget
 sudo apt install -y curl
 sudo apt install -y llvm
@@ -32,6 +31,10 @@ sudo apt install -y python3-venv
 
 pip install --upgrade pip setuptools wheel # in (venv)
 pip install pymongo selenium webdriver-manager django 
+
+# Chrome for WebDrive
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo apt install ./google-chrome-stable_current_amd64.deb
 ```
 
 ### Notes
